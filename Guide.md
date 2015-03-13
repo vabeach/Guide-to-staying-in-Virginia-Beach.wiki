@@ -1,3 +1,5 @@
+# Guide to staying in Virginia Beach
+
 ![Va beach hotels ](http://www.vabeach.com/wp-content/uploads/2014/03/virginia-beach-hotels.jpg)
 
 Making arrangements for any excursion can be intense, particularly with regards to foreseeing how your day's exercises will play out and getting the best position on your lodging. That incorporates both valuing and area, in connection to where a large portion of the exercises will be going on. Here are a few tips that can help you concentrate on having a ton of fun and not stress over things like the funds. 
